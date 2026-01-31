@@ -1,0 +1,9 @@
+name: CustomAbilities
+version: 1.0
+main: me.dum.Main
+api-version: 1.21
+commands:
+  abilitiesreload:
+    description: Reloads the abilities configuration
+    usage: /abilitiesreload
+    permission: abilities.reload

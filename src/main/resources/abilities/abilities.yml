@@ -1,0 +1,46 @@
+abilities:
+  fireball:
+    enabled: true
+    permission: "abilities.fireball"
+
+    lore: "Fireball"
+
+    fancyLore:
+      - "&6Fireball Ability"
+      - "&7Right-click to launch a fireball!"
+      - "&8Cooldown: %cooldown% seconds"
+
+    velocity: 1.5
+    damage: 8.0
+
+    cooldown: 5
+
+    explosion:
+      enabled: true
+      power: 2.0
+      setFire: true
+      breakBlocks: false
+
+    particles:
+      enabled: true
+      type: "FLAME"
+      count: 10
+
+    sound:
+      onLaunch: "ENTITY_BLAZE_SHOOT"
+      onHit: "ENTITY_GENERIC_EXPLODE"
+
+    requiredWeaponTypes:
+      - WOODEN_SWORD
+      - STONE_SWORD
+      - IRON_SWORD
+      - GOLDEN_SWORD
+      - DIAMOND_SWORD
+      - NETHERITE_SWORD
+
+messages:
+  fireballLaunch: "&aLaunched!"
+  cooldown: "&cWait %time%s"
+  wrongWeapon: "&cHold a sword"
+  abilityDisabled: "&cDisabled"
+  noPermission: "&cNo permission"
